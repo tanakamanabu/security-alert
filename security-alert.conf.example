@@ -1,0 +1,21 @@
+# /etc/security-alert.conf
+# security-alert.sh の設定。書いた項目だけスクリプトの既定値を上書きする。
+
+# 通知先（複数ならカンマ区切り）
+MAIL_TO="admin@example.com"
+
+# 差出人
+#MAIL_FROM="security-alert@example.com"
+
+# 同じアドバイザリを再通知する間隔（日）
+#REMIND_DAYS=3
+
+# 通知済みの記録を置く場所
+#STATE_DIR="/var/lib/security-alert"
+
+# sendmail 互換コマンド
+#SENDMAIL="/usr/sbin/sendmail"
+
+# Important のときに通知するパッケージ（パッケージ名に対する正規表現）
+# 使っていないサービスは外し、外部公開しているサービスを足す。
+#WATCH_REGEX='^(httpd.*|mod_.*|nginx.*|php.*|openssl.*|gnutls.*|postfix.*|openssh.*|libnghttp2|nghttp2|libxml2.*|expat.*|pcre2.*|zlib.*|libzstd.*|xz.*|libcurl.*|curl.*|kernel.*|glibc.*|sudo.*|polkit.*|systemd.*|dbus.*|composer)$'

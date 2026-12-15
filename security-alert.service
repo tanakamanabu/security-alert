@@ -1,0 +1,9 @@
+[Unit]
+Description=Check security updates and notify by mail
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/security-alert.sh
+Nice=10
